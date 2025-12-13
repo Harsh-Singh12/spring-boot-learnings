@@ -14,4 +14,11 @@ Each folder covers a specific concept with small working examples.
 - JPA / Hibernate
 - Kafka (in future)
 
+## 📁 Structure
 
+annotations/ -> Custom annotations + AOP demos
+reactive/ -> WebFlux, Mono/Flux examples
+security/ -> JWT, filters, password encoding
+testing/ -> JUnit & MockWebServer demos
+redis/ -> Caching + RedisTemplate
+rest-api/ -> CRUD + validation
